@@ -1,0 +1,68 @@
+.main-info {
+    margin: 10px;
+    display: flex;
+    width: 97%;
+    height: 80%;
+}
+.text-field {
+    display: inline-block;
+    margin: 10px;
+    width: 25%;
+    padding-top: 55px;
+    padding-left: 10px;
+    font-size: large;
+    font-family: "Noto Sans Gothic", serif;
+    color: ghostwhite;
+    border-radius: 10px;
+    background-image: url(../files/backgrounds/text-background.jpg);
+    background-position: center center;
+    background-size: cover;
+    align-items: center;
+}
+.pictureField {
+    display: inline-block;
+    margin: 10px;
+    height: 520px;
+    max-width: 95%;
+ }
+.picture-field-container {
+    display: inline-block;
+    width: 70%;
+}
+.add-to-favorites {
+    display: inline-block;
+    border: 1px silver solid;
+    border-radius: 10px;
+    width: 50px;
+    height: 50px;
+    margin-top: 2%;
+    margin-right: 2%;
+    background-position: center center;
+    background-size: cover;
+}
+
+#favorites_button-no {
+    background-image: url(../files/star-no-favorite.jpg);
+}
+#favorites_button-yes {
+    background-image: url(../files/star-favorite.jpg);
+}
+
+.music {
+    display: inline-block;
+    border: 1px silver solid;
+    border-radius: 10px;
+    width: 50px;
+    height: 50px;
+    float: right;
+    margin-top: 2%;
+    margin-right: 2%;
+    background-position: center center;
+    background-size: cover;
+}
+#play-music-no {
+    background-image: url(../files/no-music.jpg);
+}
+#play-music-yes {
+    background-image: url(../files/yes-music.jpg);
+}

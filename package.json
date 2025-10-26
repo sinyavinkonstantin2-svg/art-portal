@@ -1,0 +1,15 @@
+{
+  "name": "ArtPortal",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true,
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "rapier": "^1.0.5",
+    "three": "^0.180.0"
+  }
+}

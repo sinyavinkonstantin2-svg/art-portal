@@ -1,0 +1,26 @@
+.swiper {
+    margin: 10px;
+    content-visibility: inherit ;
+    width: 97%;
+    height: 30%;
+}
+.swiper-slide {
+    min-height: 350px;
+    max-height: 350px;
+    width: 700px;
+    max-width: 700px;
+    background-image: url("../files/r_picture.jpg");
+    background-size: 100% 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+.swiper-slide-image {
+    height: 240px;
+    /*max-height: 240px;*/
+    width: 170px;
+    /*max-width: 170px;*/
+    /*border: 15px solid silver;*/
+    /*border-radius: 10px;*/
+}
